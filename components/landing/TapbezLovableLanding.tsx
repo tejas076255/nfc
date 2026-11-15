@@ -547,6 +547,10 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
             <img
               src="/landing/tapbez-logo-header.png"
               alt="Tapbez logo"
+              width={140}
+              height={36}
+              fetchPriority="high"
+              decoding="async"
               className="h-9 w-auto object-contain"
             />
           </Link>
@@ -718,6 +722,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                 alt="Tapbez NFC business cards — matte black, white PVC and gold metal cards beside a smartphone showing a digital business profile"
                 width={1024}
                 height={1024}
+                fetchPriority="high"
+                loading="eager"
+                decoding="async"
                 className="h-full w-full max-h-[380px] sm:max-h-[420px] lg:max-h-[440px] rounded-xl sm:rounded-2xl object-cover"
               />
             </div>
@@ -783,6 +790,10 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                   <img
                     src={product.image}
                     alt={product.imageAlt}
+                    width={340}
+                    height={240}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
@@ -852,6 +863,8 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                   alt="A matte black NFC business card being tapped against the back of a smartphone, opening the owner's digital profile"
                   width={1024}
                   height={1024}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full max-h-[340px] sm:max-h-[370px] lg:max-h-[400px] object-cover"
                 />
               </div>
@@ -1187,7 +1200,7 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                 {/* Logo Upload Input */}
                 <div>
                   <div className="flex items-center justify-between">
-                    <label className="text-xs sm:text-sm font-bold text-slate-800">Company Logo Preview</label>
+                    <label htmlFor="custom-logo-file" className="text-xs sm:text-sm font-bold text-slate-800">Company Logo Preview</label>
                     {customLogoUrl && customLogoUrl !== "/landing/tapbez-logo-header.png" && (
                       <button
                         type="button"
@@ -1200,8 +1213,10 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                   </div>
                   <input
                     ref={fileInputRef}
+                    id="custom-logo-file"
                     type="file"
                     accept="image/*"
+                    aria-label="Upload Company Logo"
                     onChange={handleLogoUpload}
                     className="sr-only"
                   />
@@ -1276,6 +1291,10 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                 <img
                   src="/landing/customizer-preview.jpg"
                   alt="Customizer live card rendering sample"
+                  width={340}
+                  height={105}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full max-h-[105px] object-cover"
                 />
               </div>
@@ -1515,6 +1534,8 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                   alt="A set of branded matte black Tapbez NFC cards arranged for a corporate team"
                   width={1024}
                   height={1024}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full max-h-[340px] sm:max-h-[380px] lg:max-h-[400px] object-cover"
                 />
               </div>
@@ -1530,6 +1551,7 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                 type="button"
                 onClick={() => setQuoteModalOpen(false)}
                 className="absolute right-5 top-5 rounded-full p-2 text-slate-400 hover:bg-slate-800 hover:text-white"
+                aria-label="Close corporate quote modal"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -1556,8 +1578,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                   )}
 
                   <div>
-                    <label className="text-xs font-bold text-slate-300">Company Name *</label>
+                    <label htmlFor="quote-company" className="text-xs font-bold text-slate-300">Company Name *</label>
                     <input
+                      id="quote-company"
                       type="text"
                       required
                       value={quoteCompany}
@@ -1568,8 +1591,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                   </div>
 
                   <div>
-                    <label className="text-xs font-bold text-slate-300">Contact Person *</label>
+                    <label htmlFor="quote-contact" className="text-xs font-bold text-slate-300">Contact Person *</label>
                     <input
+                      id="quote-contact"
                       type="text"
                       required
                       value={quoteContact}
@@ -1581,8 +1605,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
 
                   <div className="grid gap-3 sm:grid-cols-2">
                     <div>
-                      <label className="text-xs font-bold text-slate-300">Mobile Number *</label>
+                      <label htmlFor="quote-mobile" className="text-xs font-bold text-slate-300">Mobile Number *</label>
                       <input
+                        id="quote-mobile"
                         type="tel"
                         required
                         value={quoteMobile}
@@ -1592,8 +1617,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                       />
                     </div>
                     <div>
-                      <label className="text-xs font-bold text-slate-300">Work Email</label>
+                      <label htmlFor="quote-email" className="text-xs font-bold text-slate-300">Work Email</label>
                       <input
+                        id="quote-email"
                         type="email"
                         value={quoteEmail}
                         onChange={(e) => setQuoteEmail(e.target.value)}
@@ -1605,8 +1631,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
 
                   <div className="grid gap-3 sm:grid-cols-2">
                     <div>
-                      <label className="text-xs font-bold text-slate-300">Quantity</label>
+                      <label htmlFor="quote-quantity" className="text-xs font-bold text-slate-300">Quantity</label>
                       <select
+                        id="quote-quantity"
                         value={selectedQuantity}
                         onChange={(e) => setSelectedQuantity(e.target.value)}
                         className="mt-1 w-full rounded-xl border border-slate-700 bg-slate-800 px-3.5 py-2.5 text-sm text-white focus:border-[#00b39d] focus:outline-none"
@@ -1620,8 +1647,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                     </div>
 
                     <div>
-                      <label className="text-xs font-bold text-slate-300">Preferred Card Type</label>
+                      <label htmlFor="quote-card-type" className="text-xs font-bold text-slate-300">Preferred Card Type</label>
                       <select
+                        id="quote-card-type"
                         value={quoteCardType}
                         onChange={(e) => setQuoteCardType(e.target.value)}
                         className="mt-1 w-full rounded-xl border border-slate-700 bg-slate-800 px-3.5 py-2.5 text-sm text-white focus:border-[#00b39d] focus:outline-none"
@@ -1634,8 +1662,9 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
                   </div>
 
                   <div>
-                    <label className="text-xs font-bold text-slate-300">Additional Requirements</label>
+                    <label htmlFor="quote-requirements" className="text-xs font-bold text-slate-300">Additional Requirements</label>
                     <textarea
+                      id="quote-requirements"
                       rows={2}
                       value={quoteRequirements}
                       onChange={(e) => setQuoteRequirements(e.target.value)}
@@ -1744,6 +1773,10 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
               <img
                 src="/landing/tapbez-logo-footer.png"
                 alt="Tapbez logo"
+                width={140}
+                height={40}
+                loading="lazy"
+                decoding="async"
                 className="h-10 w-auto object-contain"
               />
               <p className="mt-3 text-sm leading-relaxed text-slate-400">

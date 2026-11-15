@@ -73,6 +73,12 @@ export default async function RootLayout({
   return (
     <html lang="en" className="light scroll-smooth" suppressHydrationWarning>
       <head>
+        <link
+          rel="preload"
+          as="image"
+          href="/landing/hero-composition.jpg"
+          fetchPriority="high"
+        />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
