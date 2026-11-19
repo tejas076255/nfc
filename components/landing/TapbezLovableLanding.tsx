@@ -54,6 +54,7 @@ const SITE_DATA = {
   currency: "₹",
   announcement: "Smart NFC Business Cards Starting at ₹999",
   whatsappNumber: "919999999999", // Can be configured
+  email: "info.upmark.in@gmail.com",
 };
 
 const NAV_LINKS = [
@@ -1782,6 +1783,15 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
               <p className="mt-3 text-sm leading-relaxed text-slate-400">
                 One smart card for your entire professional identity — tap, share and stay connected.
               </p>
+              <div className="mt-4 flex items-center gap-2 text-sm text-slate-300">
+                <Mail className="h-4 w-4 text-[#00b39d]" />
+                <a
+                  href={`mailto:${SITE_DATA.email}`}
+                  className="font-medium text-slate-300 transition-colors hover:text-[#00b39d]"
+                >
+                  {SITE_DATA.email}
+                </a>
+              </div>
             </div>
 
             <nav aria-label="Footer" className="grid grid-cols-2 gap-x-10 gap-y-2.5 sm:grid-cols-3">

@@ -83,9 +83,17 @@ export default async function HomePage({
         "@id": "https://tapbez.in/#organization",
         name: "Tapbez",
         url: "https://tapbez.in",
+        email: "info.upmark.in@gmail.com",
         logo: {
           "@type": "ImageObject",
           url: "https://tapbez.in/landing/tapbez-logo-header.png",
+        },
+        contactPoint: {
+          "@type": "ContactPoint",
+          email: "info.upmark.in@gmail.com",
+          contactType: "customer support",
+          areaServed: "IN",
+          availableLanguage: ["English", "Hindi"],
         },
       },
       {
@@ -112,6 +120,51 @@ export default async function HomePage({
           price: "1999",
           availability: "https://schema.org/InStock",
         },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What is an NFC business card?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "An NFC business card looks like a regular card but carries a small NFC chip. When someone taps it against their smartphone, your digital business profile opens instantly — no typing, no searching, no app required.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How does an NFC card work?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Your card stores a link to your digital profile. When it is tapped on a compatible smartphone, the phone reads the card and opens your profile in the browser. You can also share the same profile through its unique link or QR code.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Does the other person need an app?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "No. The person receiving your details does not need any app. Modern smartphones open NFC links directly in their default browser when the card is tapped.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can I update my contact details later?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Your digital profile is editable, so you can update your phone number, role, links, photos and services anytime — the physical card keeps working without reprinting.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What happens if someone's phone does not support NFC?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Every Tapbez card also carries a high-contrast QR code and a unique profile link, so anyone can open your profile by simply scanning the card with their camera or clicking the link.",
+            },
+          },
+        ],
       },
     ],
   };

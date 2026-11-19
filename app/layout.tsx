@@ -28,9 +28,16 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tapbez.in"),
   title: "tapbez | Smart Contactless NFC Business Cards & Executive Identity",
   description:
     "Universal contactless NFC business cards and digital identity platform for leaders. Instant 0.4s vCard transmission, real-time tap telemetry, dynamic multi-profile routing, and remote freeze lock.",
+  alternates: {
+    canonical: "https://tapbez.in",
+  },
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION || "google-site-verification",
+  },
   icons: {
     icon: [
       { url: "/favicon.ico" },
