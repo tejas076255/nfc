@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     canonical: "https://tapbez.in",
   },
   verification: {
-    google: process.env.GOOGLE_SITE_VERIFICATION || "google-site-verification",
+    google: "sES3B-tu9B6cZHtHYy8MT54krhcF4Xs3e85TAFdqGmk",
   },
   icons: {
     icon: [
@@ -80,6 +80,7 @@ export default async function RootLayout({
   return (
     <html lang="en" className="light scroll-smooth" suppressHydrationWarning>
       <head>
+        <meta name="google-site-verification" content="sES3B-tu9B6cZHtHYy8MT54krhcF4Xs3e85TAFdqGmk" />
         <link
           rel="preload"
           as="image"
