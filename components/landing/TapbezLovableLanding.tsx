@@ -674,7 +674,7 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
             </motion.p>
 
             <motion.h1 variants={itemVariants} className="font-display text-3xl font-extrabold leading-[1.15] tracking-tight text-[#0b182d] sm:text-4xl lg:text-5xl">
-              Your Next Connection Starts With a Tap.
+              <span className="text-[#00b39d]">Tapbez:</span> Your Next Connection Starts With a Tap.
             </motion.h1>
 
             <motion.p variants={itemVariants} className="mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">

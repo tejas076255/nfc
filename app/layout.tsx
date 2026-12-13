@@ -29,9 +29,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://tapbez.in"),
-  title: "tapbez | Smart Contactless NFC Business Cards & Executive Identity",
+  title: "Tapbez | Smart Contactless NFC Business Cards & Digital Profiles India",
   description:
-    "Universal contactless NFC business cards and digital identity platform for leaders. Instant 0.4s vCard transmission, real-time tap telemetry, dynamic multi-profile routing, and remote freeze lock.",
+    "Tapbez provides smart contactless NFC business cards and digital business profiles in India. Instant 0.4s vCard sharing, zero app needed, real-time tap telemetry, and free delivery.",
   alternates: {
     canonical: "https://tapbez.in",
   },

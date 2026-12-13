@@ -6,9 +6,9 @@ import { getCurrentSession } from "@/lib/auth/session";
 import { TapbezLovableLanding } from "@/components/landing/TapbezLovableLanding";
 
 export const metadata: Metadata = {
-  title: "Tapbez | Smart Contactless NFC Business Cards & Executive Identity",
+  title: "Tapbez | Smart Contactless NFC Business Cards & Digital Profiles India",
   description:
-    "Universal contactless NFC business cards and digital identity platform for leaders. Instant 0.4s vCard transmission, zero app needed, real-time tap telemetry, and free delivery across India.",
+    "Tapbez provides smart contactless NFC business cards and digital business profiles in India. Instant 0.4s vCard sharing, zero app needed, real-time tap telemetry, and free delivery.",
   keywords: [
     "NFC Business Card",
     "Smart Business Card",
