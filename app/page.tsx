@@ -82,6 +82,7 @@ export default async function HomePage({
         "@type": "Organization",
         "@id": "https://tapbez.in/#organization",
         name: "Tapbez",
+        alternateName: ["tapbez", "Tapbez India", "tapbez.in"],
         url: "https://tapbez.in",
         email: "info.upmark.in@gmail.com",
         logo: {
@@ -101,13 +102,33 @@ export default async function HomePage({
         "@id": "https://tapbez.in/#website",
         url: "https://tapbez.in",
         name: "Tapbez",
+        alternateName: ["tapbez", "tapbez.in"],
+        description:
+          "Tapbez smart contactless NFC business cards and digital business profile platform in India.",
+        inLanguage: "en-IN",
         publisher: {
           "@id": "https://tapbez.in/#organization",
         },
       },
       {
         "@type": "Product",
-        name: "Customized Metal NFC Business Card",
+        name: "Tapbez Classic PVC NFC Business Card",
+        image: "https://tapbez.in/landing/card-custom-pvc.jpg",
+        description: "Custom matte PVC smart NFC business card with QR code and instant digital profile sharing.",
+        brand: {
+          "@type": "Brand",
+          name: "Tapbez",
+        },
+        offers: {
+          "@type": "Offer",
+          priceCurrency: "INR",
+          price: "999",
+          availability: "https://schema.org/InStock",
+        },
+      },
+      {
+        "@type": "Product",
+        name: "Tapbez Customized Metal NFC Business Card",
         image: "https://tapbez.in/landing/card-metal.jpg",
         description: "Premium laser-etched metal NFC smart business card with tap-to-share digital profile.",
         brand: {

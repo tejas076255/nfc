@@ -670,7 +670,7 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
           <motion.div variants={itemVariants}>
             <motion.p variants={itemVariants} className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#00b39d]/30 bg-[#00b39d]/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#009c88]">
               <Sparkles className="h-3.5 w-3.5 text-[#00b39d]" />
-              The Future of Professional Networking
+              Tapbez · The Future of Professional Networking
             </motion.p>
 
             <motion.h1 variants={itemVariants} className="font-display text-3xl font-extrabold leading-[1.15] tracking-tight text-[#0b182d] sm:text-4xl lg:text-5xl">
@@ -679,7 +679,7 @@ export function TapbezLovableLanding({ sessionUser }: TapbezLandingProps) {
 
             <motion.p variants={itemVariants} className="mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
               Share your contact details, portfolio, services and professional identity instantly with
-              one smart NFC business card.
+              one Tapbez smart NFC business card.
             </motion.p>
 
             <motion.p variants={itemVariants} className="mt-3.5 text-lg font-bold text-[#0b182d] flex items-center gap-2">
